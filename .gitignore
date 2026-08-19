@@ -28,6 +28,9 @@ yarn-error.log*
 # local env files
 .env*.local
 
+# personal profile photo (not for public repo)
+/public/IMG_0426.JPG
+
 # vercel
 .vercel
 

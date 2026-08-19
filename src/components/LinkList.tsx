@@ -8,7 +8,7 @@ type LinkListProps = {
 
 export default function LinkList({ links, counts }: LinkListProps) {
   return (
-    <div className="flex w-full flex-col gap-3">
+    <div className="flex w-full flex-col gap-4">
       {links.map((link) => (
         <LinkCard key={link.id} link={link} initialCount={counts[link.id] ?? 0} />
       ))}

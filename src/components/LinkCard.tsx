@@ -29,10 +29,10 @@ export default function LinkCard({ link, initialCount }: LinkCardProps) {
       target="_blank"
       rel="noopener noreferrer"
       onClick={handleClick}
-      className="flex w-full items-center justify-between rounded-xl border border-neutral-200 bg-white px-5 py-4 text-foreground shadow-sm transition-colors hover:bg-neutral-50 active:scale-[0.99] dark:border-neutral-700 dark:bg-neutral-800 dark:hover:bg-neutral-700"
+      className="group flex w-full items-center justify-between rounded-2xl border border-white/60 bg-white/40 px-6 py-4 text-foreground shadow-[0_8px_24px_-12px_rgba(120,80,40,0.35)] backdrop-blur-md transition-all duration-200 hover:-translate-y-0.5 hover:bg-white/55 active:translate-y-0 active:scale-[0.99] dark:border-white/10 dark:bg-white/5 dark:hover:bg-white/10"
     >
       <span className="font-medium">{link.title}</span>
-      <span className="text-xs text-neutral-400 dark:text-neutral-500">
+      <span className="rounded-full bg-black/5 px-2.5 py-1 text-xs text-neutral-500 transition-colors group-hover:bg-black/10 dark:bg-white/10 dark:text-neutral-400 dark:group-hover:bg-white/15">
         클릭 {count}
       </span>
     </a>
